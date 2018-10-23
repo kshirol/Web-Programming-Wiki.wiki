@@ -1,0 +1,1 @@
+[Golang Scale](https://medium.com/smsjunk/handling-1-million-requests-per-minute-with-golang-f70ac505fcaa)

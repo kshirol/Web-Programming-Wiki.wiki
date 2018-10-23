@@ -1,1 +1,0 @@
-[REST vs Websockets](https://www.pubnub.com/blog/2015-01-05-websockets-vs-rest-api-understanding-the-difference/)
